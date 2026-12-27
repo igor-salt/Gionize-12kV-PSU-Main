@@ -1,0 +1,15 @@
+# KiCad temp & locks
+*~
+*.bak
+*.lck
+*-backups/
+fp-info-cache
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+*.FCStd2
+
+# OS junk
+.DS_Store
+Thumbs.db
