@@ -1,0 +1,14 @@
+# Бинарные форматы (Git не меняет содержимое)
+*.FCStd binary
+*.FCBak binary
+*.png binary
+*.pdf binary
+
+# Текстовые CAD- и 3D-форматы (единый формат строк без автозамены)
+*.step text eol=lf
+*.stp text eol=lf
+*.kicad_pro text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_sym text eol=lf
+*.kicad_mod text eol=lf
