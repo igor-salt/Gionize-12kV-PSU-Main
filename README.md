@@ -65,6 +65,9 @@ Every PCB subproject uses relative `${KIPRJMOD}` paths in local `sym-lib-table` 
 * **`mcad/enclosures/`:** Contains the official **Hammond 1598JSGY** STEP assembly (`1598J ASSEMBLY.stp`, `280.1 × 199.5 × 75.8 mm`).
 * **`mcad/custom-parts/`:** Contains laser-cutting files (`acrylic-box-168x156x54-4mm.dxf` and `.svg`) for the **`168 × 156 × 54 mm`** floating island enclosure made from **4 mm cast acrylic (PMMA)** with finger-jointed walls, a removable top lid with an inner centering rim, and side pass-through holes (`2× Ø 6.6 mm` for HV cables, `1× Ø 3.0 mm` for POF).
 
+### Full System Assembly Overview
+![Full System Assembly Animation](docs/full-system-assembly.gif)
+
 #### Dielectric Acrylic Box Assembly Guide
 ![Acrylic Box Assembly Animation](docs/acrylic-box-assembly.gif)
 
